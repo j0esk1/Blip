@@ -1,16 +1,16 @@
-<h1 align="center">Blip!</h1>
-
 <p align="center">
-  <b>A tiny pixel creature that lives on your Mac's desktop.</b><br>
-  It eats the files you feed it, grows up based on what you do all day, climbs your windows, and can never die.
+  <img src="docs/art/hero.svg" width="100%" alt="BLIP! in big colourful pixel letters over a pink and blue sky, with six little Blips bobbing on the grass">
 </p>
 
 <p align="center">
-  <a href="https://github.com/alsojosephcarter-netizen/Blip/releases/latest/download/Blip-macOS.zip"><b>⬇️ Download for macOS</b></a>
-  ·
-  <a href="#-lives-in-brimlys-notch">🏠 Works with Brimly</a>
-  ·
-  <a href="#-installing">How to open it</a>
+  <b>A tiny pixel creature that lives on your Mac's desktop.</b> ✨<br>
+  It eats the files you feed it, grows up based on what you do all day, climbs your windows, and can never die. 💛
+</p>
+
+<p align="center">
+  <a href="https://github.com/alsojosephcarter-netizen/Blip/releases/latest/download/Blip-macOS.zip"><img src="docs/art/btn-download.svg" height="56" alt="Download for Mac"></a>
+  <a href="#lives-in-the-notch"><img src="docs/art/btn-brimly.svg" height="56" alt="Works with Brimly"></a>
+  <a href="#installing"><img src="docs/art/btn-help.svg" height="56" alt="How to open it"></a>
 </p>
 
 <p align="center">
@@ -19,7 +19,8 @@
 
 <br>
 
-## 🐣 Meet Blip
+<a name="meet-blip"></a>
+<p align="center"><img src="docs/art/meet.svg" width="100%" alt="Meet Blip: it grows up with you"></p>
 
 Blip starts as a little yellow baby with a sprout on its head and grows up as you use your Mac. **Whatever you spend your day doing shapes who it becomes:**
 
@@ -37,7 +38,8 @@ At level 10 it **evolves** into its final form: a Wizard, a Dragon, a Painter, a
 
 <br>
 
-## 🎮 Things it does
+<a name="things-it-does"></a>
+<p align="center"><img src="docs/art/things.svg" width="100%" alt="Things it does: climbs, flies, dances, naps"></p>
 
 - **Notices what you're doing.** Headphones and a wiggle when music plays, a controller while you game, a tiny laptop while you code, popcorn while you watch videos.
 - **Climbs your windows.** It walks over to the side of a window, climbs up the outside and hangs on, then jumps off with a "wheee!".
@@ -48,7 +50,8 @@ At level 10 it **evolves** into its final form: a Wizard, a Dragon, a Painter, a
 
 <br>
 
-## 🍕 Feeding
+<a name="feeding"></a>
+<p align="center"><img src="docs/art/feeding.svg" width="100%" alt="Feeding: pizza is its favourite"></p>
 
 <img src="docs/snacks.png" width="45%" align="right" alt="The snack picker: a grid of 16 foods, with pizza highlighted as Blip's favourite">
 
@@ -60,7 +63,8 @@ When it's full, it'll tell you.
 
 <br clear="right">
 
-## 🧸 Its own menu
+<a name="its-own-menu"></a>
+<p align="center"><img src="docs/art/menu.svg" width="100%" alt="Its own menu: double-tap Blip to open it"></p>
 
 <p align="center">
   <img src="docs/menu.png" width="100%" alt="Blip's pixel-art menu with five tabs: Home, Fits, Trick, Badge and Sense">
@@ -76,7 +80,8 @@ Blip earns **coins** from eating and hanging out with you. Spend them on furnitu
 
 <br>
 
-## 🏠 Lives in Brimly's notch
+<a name="lives-in-the-notch"></a>
+<p align="center"><img src="docs/art/notch.svg" width="100%" alt="Lives in the notch: works with Brimly"></p>
 
 <p align="center">
   <img src="docs/notch.png" width="100%" alt="The NOTCH button in Blip's menu, and Blip living in a MacBook notch: normal, dancing with headphones, in a wizard hat and asleep">
@@ -92,7 +97,8 @@ To bring it back, hover the notch and tap the 🐾 button. Blip drops out of the
 
 <br>
 
-## 👀 Senses <sup>all off until you turn them on</sup>
+<a name="senses"></a>
+<p align="center"><img src="docs/art/senses.svg" width="100%" alt="Senses: all off until you turn them on"></p>
 
 | Sense | What Blip does |
 |---|---|
@@ -104,7 +110,8 @@ To bring it back, hover the notch and tap the 🐾 button. Blip drops out of the
 
 <br>
 
-## 📦 Installing
+<a name="installing"></a>
+<p align="center"><img src="docs/art/install.svg" width="100%" alt="Installing: three steps and it's home"></p>
 
 1. [Download `Blip-macOS.zip`](https://github.com/alsojosephcarter-netizen/Blip/releases/latest/download/Blip-macOS.zip) and unzip it.
 2. Drag **Blip** into **Applications** and open it.
@@ -130,6 +137,13 @@ open build/Blip.app
 
 <br>
 
-## 📄 License
+<a name="license"></a>
+<p align="center"><img src="docs/art/license.svg" width="100%" alt="License: free and open source"></p>
 
 Free and open source under the [GPL-3.0](LICENSE), same as Brimly.
+
+<br>
+
+<p align="center">
+  <img src="docs/art/footer.svg" width="100%" alt="Thanks for stopping by: six Blips waving goodbye on the grass">
+</p>
