@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alsojosephcarter-netizen/Blip/releases/latest/download/Blip-macOS.zip"><img src="docs/art/btn-download.svg" height="56" alt="Download for Mac"></a>
+  <a href="https://github.com/j0esk1/Blip/releases/latest/download/Blip-macOS.zip"><img src="docs/art/btn-download.svg" height="56" alt="Download for Mac"></a>
   <a href="#lives-in-the-notch"><img src="docs/art/btn-brimly.svg" height="56" alt="Works with Brimly"></a>
   <a href="#installing"><img src="docs/art/btn-help.svg" height="56" alt="How to open it"></a>
 </p>
@@ -87,7 +87,7 @@ Blip earns **coins** from eating and hanging out with you. Spend them on furnitu
   <img src="docs/notch.png" width="100%" alt="The NOTCH button in Blip's menu, and Blip living in a MacBook notch: normal, dancing with headphones, in a wizard hat and asleep">
 </p>
 
-Blip works with **[Brimly](https://github.com/alsojosephcarter-netizen/Brimly)**, the app that turns your MacBook's notch into live activities and tools.
+Blip works with **[Brimly](https://github.com/j0esk1/Brimly)**, the app that turns your MacBook's notch into live activities and tools.
 
 Don't want Blip running around your screen? **Send it up to the notch.** Tap **NOTCH** in Blip's menu and it jumps up and moves in, living right next to your music as a live activity. It still dances, sleeps and wears its outfits up there, and anything it says pops out of the notch.
 
@@ -113,7 +113,7 @@ To bring it back, hover the notch and tap the 🐾 button. Blip drops out of the
 <a name="installing"></a>
 <p align="center"><img src="docs/art/install.svg" width="100%" alt="Installing: three steps and it's home"></p>
 
-1. [Download `Blip-macOS.zip`](https://github.com/alsojosephcarter-netizen/Blip/releases/latest/download/Blip-macOS.zip) and unzip it.
+1. [Download `Blip-macOS.zip`](https://github.com/j0esk1/Blip/releases/latest/download/Blip-macOS.zip) and unzip it.
 2. Drag **Blip** into **Applications** and open it.
 3. macOS will block it the first time, because Blip isn't signed with an Apple developer account yet. Open **System Settings → Privacy & Security**, scroll down, click **Open Anyway** next to Blip, then confirm.
 
